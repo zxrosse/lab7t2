@@ -1,0 +1,17 @@
+package com.common.enums;
+
+public enum Operation {
+    CREATE_AIRCRAFT,
+    GET_ALL_AIRCRAFT,
+    GET_AIRCRAFT_BY_MODEL,
+    UPDATE_AIRCRAFT,
+    DELETE_AIRCRAFT,
+
+    RENT_AIRCRAFT,
+    MAINTENANCE_AIRCRAFT,
+
+    GET_STATS,
+    GET_LOG,
+
+    DISCONNECT
+}
