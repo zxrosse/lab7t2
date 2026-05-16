@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="600.0" prefWidth="850.0" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gui.utils.controllers.AircraftController">
+    <children>
+        <Label layoutX="293.0" layoutY="14.0" text="Управление парком Аэропорта" textFill="#2c3e50">
+            <font>
+                <Font name="System Bold" size="20.0" />
+            </font>
+        </Label>
+
+        <TableView fx:id="aircraftTable" layoutX="20.0" layoutY="60.0" prefHeight="300.0" prefWidth="810.0">
+            <columns>
+                <TableColumn fx:id="modelColumn" prefWidth="200.0" text="Модель" />
+                <TableColumn fx:id="typeColumn" prefWidth="180.0" text="Тип" />
+                <TableColumn fx:id="rangeColumn" prefWidth="200.0" text="Дальность (км)" />
+                <TableColumn fx:id="capacityColumn" prefWidth="220.0" text="Грузоподъемность (кг)" />
+            </columns>
+        </TableView>
+
+        <GridPane layoutX="20.0" layoutY="380.0" prefHeight="150.0" prefWidth="480.0" hgap="10" vgap="10">
+            <columnConstraints>
+                <ColumnConstraints prefWidth="150.0" />
+                <ColumnConstraints prefWidth="320.0" />
+            </columnConstraints>
+            <rowConstraints>
+                <RowConstraints />
+                <RowConstraints />
+                <RowConstraints />
+                <RowConstraints />
+            </rowConstraints>
+            <children>
+                <Label text="Модель:" />
+                <TextField fx:id="modelField" GridPane.columnIndex="1" />
+
+                <Label text="Тип судна:" GridPane.rowIndex="1" />
+                <ComboBox fx:id="typeComboBox" prefWidth="320.0" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+
+                <Label text="Дальность:" GridPane.rowIndex="2" />
+                <TextField fx:id="rangeField" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+
+                <Label text="Грузоподъемность:" GridPane.rowIndex="3" />
+                <TextField fx:id="capacityField" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+            </children>
+        </GridPane>
+
+        <VBox layoutX="530.0" layoutY="380.0" prefHeight="150.0" prefWidth="300.0" spacing="10">
+            <children>
+                <HBox spacing="10">
+                    <children>
+                        <TextField fx:id="yearField" promptText="Год выпуска" prefWidth="145.0"/>
+                        <TextField fx:id="priceField" promptText="Цена ($)" prefWidth="145.0"/>
+                    </children>
+                </HBox>
+                <Button mnemonicParsing="false" onAction="#onCreateAircraft" prefWidth="300.0" style="-fx-background-color: #2ecc71; -fx-text-fill: white;" text="Добавить во флот" />
+                <Button mnemonicParsing="false" onAction="#onDeleteAircraft" prefWidth="300.0" style="-fx-background-color: #e74c3c; -fx-text-fill: white;" text="Удалить судно" />
+                <Button mnemonicParsing="false" onAction="#onMaintenanceAircraft" prefWidth="300.0" style="-fx-background-color: #f1c40f; -fx-text-fill: white;" text="Отправить на техосмотр (ТО)" />
+            </children>
+        </VBox>
+
+        <Separator layoutX="20.0" layoutY="545.0" prefWidth="810.0" />
+
+        <TextField fx:id="customerField" layoutX="20.0" layoutY="560.0" prefHeight="26.0" prefWidth="250.0" promptText="Имя клиента для аренды" />
+        <Button layoutX="280.0" layoutY="560.0" mnemonicParsing="false" onAction="#onRentAircraft" style="-fx-background-color: #3498db; -fx-text-fill: white;" text="Оформить аренду" />
+
+        <Button fx:id="backButton" layoutX="740.0" layoutY="560.0" mnemonicParsing="false" onAction="#onBackButton" prefWidth="90.0" text="В меню" />
+    </children>
+</AnchorPane>

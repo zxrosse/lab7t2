@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="300.0" prefWidth="450.0" style="-fx-background-color: #f4f6f9;" xmlns="http://javafx.com/javafx/21" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.gui.utils.controllers.MenuController">
+    <children>
+        <Label layoutX="114.0" layoutY="41.0" text="Панель Управления" textFill="#2c3e50">
+            <font>
+                <Font name="System Bold" size="24.0" />
+            </font>
+        </Label>
+        <Button fx:id="aircraftManageButton" layoutX="100.0" layoutY="120.0" mnemonicParsing="false" onAction="#onAircraftManage" prefHeight="45.0" prefWidth="250.0" style="-fx-background-color: #3498db; -fx-text-fill: white;" text="Управление авиапарком">
+            <font>
+                <Font size="16.0" />
+            </font>
+        </Button>
+        <Button fx:id="exitButton" layoutX="100.0" layoutY="190.0" mnemonicParsing="false" onAction="#onExit" prefHeight="45.0" prefWidth="250.0" style="-fx-background-color: #e74c3c; -fx-text-fill: white;" text="Выйти из системы">
+            <font>
+                <Font size="16.0" />
+            </font>
+        </Button>
+    </children>
+</AnchorPane>
